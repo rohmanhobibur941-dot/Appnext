@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "508088653813",
+    "project_id": "arrow-route-7171f",
+    "storage_bucket": "arrow-route-7171f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:508088653813:android:f61b28e9d139b2bbcb32bc",
+        "android_client_info": {
+          "package_name": "com.jubahir.arrowroute"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLnGyWoNh3VPGYVnQq0RfdOsbOgwoy6uI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
